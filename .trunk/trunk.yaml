@@ -1,0 +1,11 @@
+version: 0.1
+cli:
+  version: 1.25.0
+plugins:
+  sources:
+    - id: trunk
+      uri: https://github.com/trunk-io/plugins
+      ref: v1.7.1
+
+    - id: oss-trunk-linter
+      local: .
