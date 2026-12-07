@@ -76,7 +76,7 @@ All files live in `configs/` and are listed under `exported_configs` in `plugin.
 | `.yamllint.yaml`         | yamllint             | Full rule set; `yaml-files` scoped to `*.yaml`/`*.yml`                              |
 | `.shellcheckrc`          | ShellCheck           | `enable=all`, script-relative sourcing                                              |
 | `.hadolint.yaml`         | hadolint             | Ignores unfollowable `source` directives                                            |
-| `svgo.config.js`         | SVGO                 | Keeps `viewBox`, sorts attributes, drops off-canvas paths                           |
+| `svgo.config.mjs`       | SVGO                 | Keeps `viewBox`, sorts attributes, drops off-canvas paths                           |
 | `.git-blame-ignore-revs` | Git                  | Revs to skip in `git blame` (e.g. autoformat commits)                               |
 | `.pr-labels.yaml`        | Trunk                | Auto-label PRs by changed file type                                                 |
 

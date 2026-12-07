@@ -49,4 +49,4 @@ lint:
         - configs/.stylelintrc.yaml
         - configs/.yamllint.yaml
         - configs/ruff.toml
-        - configs/svgo.config.js
+        - configs/svgo.config.mjs
